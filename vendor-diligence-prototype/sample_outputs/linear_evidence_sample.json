@@ -1,0 +1,105 @@
+[
+  {
+    "vendor_name": "Linear",
+    "source_url": "https://linear.app",
+    "source_type": "official_product_page",
+    "page_title": "Linear - Issue tracking for software teams",
+    "collected_text": "Linear. Linear is an issue tracking and project management tool built for software teams, emphasizing speed, keyboard-driven workflows, and structured cycles for planning work.",
+    "date_collected": "2026-07-19",
+    "tags": [
+      "pricing"
+    ],
+    "evidence_note": "Linear is an issue tracking and project management tool built for software teams, emphasizing speed, keyboard-driven workflows, and structured cycles for planning work.",
+    "extraction_method": "rule_based",
+    "char_count": 176
+  },
+  {
+    "vendor_name": "Linear",
+    "source_url": "https://linear.app/pricing",
+    "source_type": "pricing_page",
+    "page_title": "Linear Pricing",
+    "collected_text": "Plans. Linear offers a Free plan for small teams, and paid Business and Enterprise plans billed per user per month, with Enterprise adding advanced security and admin controls.",
+    "date_collected": "2026-07-19",
+    "tags": [
+      "security",
+      "pricing"
+    ],
+    "evidence_note": "Linear offers a Free plan for small teams, and paid Business and Enterprise plans billed per user per month, with Enterprise adding advanced security and admin controls.",
+    "extraction_method": "rule_based",
+    "char_count": 176
+  },
+  {
+    "vendor_name": "Linear",
+    "source_url": "https://linear.app/trust",
+    "source_type": "security_trust_page",
+    "page_title": "Linear Trust",
+    "collected_text": "Security. Linear's trust page states that data is encrypted in transit and at rest, and that the company undergoes regular third-party security assessments. SAML SSO is offered on the Enterprise plan.",
+    "date_collected": "2026-07-19",
+    "tags": [
+      "security",
+      "pricing"
+    ],
+    "evidence_note": "SAML SSO is offered on the Enterprise plan.",
+    "extraction_method": "rule_based",
+    "char_count": 200
+  },
+  {
+    "vendor_name": "Linear",
+    "source_url": "https://linear.app/privacy",
+    "source_type": "privacy_policy",
+    "page_title": "Linear Privacy Policy",
+    "collected_text": "Privacy. Linear's privacy policy describes what personal data is collected from users and workspace members and how long it is retained, along with data subject rights under GDPR for EU users.",
+    "date_collected": "2026-07-19",
+    "tags": [
+      "privacy"
+    ],
+    "evidence_note": "Linear's privacy policy describes what personal data is collected from users and workspace members and how long it is retained, along with data subject rights under GDPR for EU users.",
+    "extraction_method": "rule_based",
+    "char_count": 192
+  },
+  {
+    "vendor_name": "Linear",
+    "source_url": "https://linear.app/docs",
+    "source_type": "help_center",
+    "page_title": "Linear Docs",
+    "collected_text": "Documentation. Linear's documentation covers workspace setup, workflow configuration, and its API. Support is primarily through in-app chat and email; no formal SLA response times are published for lower tiers.",
+    "date_collected": "2026-07-19",
+    "tags": [
+      "support",
+      "integrations",
+      "documentation"
+    ],
+    "evidence_note": "Support is primarily through in-app chat and email; no formal SLA response times are published for lower tiers.",
+    "extraction_method": "rule_based",
+    "char_count": 210
+  },
+  {
+    "vendor_name": "Linear",
+    "source_url": "https://linear.app/integrations",
+    "source_type": "integration_page",
+    "page_title": "Linear Integrations",
+    "collected_text": "Integrations. Linear provides a GraphQL API and webhooks, with built-in integrations for source control platforms, chat tools, and design tools.",
+    "date_collected": "2026-07-19",
+    "tags": [
+      "integrations",
+      "product"
+    ],
+    "evidence_note": "Linear provides a GraphQL API and webhooks, with built-in integrations for source control platforms, chat tools, and design tools.",
+    "extraction_method": "rule_based",
+    "char_count": 144
+  },
+  {
+    "vendor_name": "Linear",
+    "source_url": "https://linearstatus.com",
+    "source_type": "status_page",
+    "page_title": "Linear Status",
+    "collected_text": "Status. Linear publishes a status page showing current operational status and a history of past incidents.",
+    "date_collected": "2026-07-19",
+    "tags": [
+      "uptime"
+    ],
+    "evidence_note": "Linear publishes a status page showing current operational status and a history of past incidents.",
+    "extraction_method": "rule_based",
+    "char_count": 106
+  }
+]

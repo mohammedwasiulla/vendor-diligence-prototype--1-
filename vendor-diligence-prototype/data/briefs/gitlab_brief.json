@@ -1,0 +1,85 @@
+{
+  "vendor_name": "GitLab",
+  "product_category": "DevOps platform (source control",
+  "sources_used": [
+    "https://about.gitlab.com",
+    "https://about.gitlab.com/integrations",
+    "https://about.gitlab.com/pricing",
+    "https://about.gitlab.com/privacy",
+    "https://about.gitlab.com/security",
+    "https://docs.gitlab.com",
+    "https://status.gitlab.com"
+  ],
+  "security_and_trust": "- GitLab is a single application covering the software development lifecycle: source control, CI/CD pipelines, container registry, and security scanning. (source: https://about.gitlab.com) - GitLab offers Free, Premium, and Ultimate tiers, priced per user per month, with differences in CI/CD minutes, advanced security scanning, and compliance features. (source: https://about.gitlab.com/pricing) - Access control features include SSO and SAML for group-level authentication. (source: https://about.gitlab.com/security)",
+  "privacy_and_data_handling": "- A data processing addendum is available for enterprise customers. (source: https://about.gitlab.com/privacy)",
+  "support_and_documentation": "- Support is available through community forums for all users and a ticketed support portal for paid tiers. (source: https://docs.gitlab.com) - Integrations exist for issue trackers, chat tools, and external CI/CD or security scanning tools. (source: https://about.gitlab.com/integrations)",
+  "integrations_and_api": "- Support is available through community forums for all users and a ticketed support portal for paid tiers. (source: https://docs.gitlab.com) - Integrations exist for issue trackers, chat tools, and external CI/CD or security scanning tools. (source: https://about.gitlab.com/integrations)",
+  "pricing_and_plans": "- GitLab offers Free, Premium, and Ultimate tiers, priced per user per month, with differences in CI/CD minutes, advanced security scanning, and compliance features. (source: https://about.gitlab.com/pricing)",
+  "missing_or_unclear": [],
+  "review_flags": [],
+  "evidence_snippets": [
+    {
+      "tag": "security",
+      "source_url": "https://about.gitlab.com",
+      "note": "GitLab is a single application covering the software development lifecycle: source control, CI/CD pipelines, container registry, and security scanning."
+    },
+    {
+      "tag": "security",
+      "source_url": "https://about.gitlab.com/pricing",
+      "note": "GitLab offers Free, Premium, and Ultimate tiers, priced per user per month, with differences in CI/CD minutes, advanced security scanning, and compliance features."
+    },
+    {
+      "tag": "pricing",
+      "source_url": "https://about.gitlab.com/pricing",
+      "note": "GitLab offers Free, Premium, and Ultimate tiers, priced per user per month, with differences in CI/CD minutes, advanced security scanning, and compliance features."
+    },
+    {
+      "tag": "product",
+      "source_url": "https://about.gitlab.com/pricing",
+      "note": "GitLab offers Free, Premium, and Ultimate tiers, priced per user per month, with differences in CI/CD minutes, advanced security scanning, and compliance features."
+    },
+    {
+      "tag": "product",
+      "source_url": "https://about.gitlab.com/security",
+      "note": "Access control features include SSO and SAML for group-level authentication."
+    },
+    {
+      "tag": "privacy",
+      "source_url": "https://about.gitlab.com/privacy",
+      "note": "A data processing addendum is available for enterprise customers."
+    },
+    {
+      "tag": "support",
+      "source_url": "https://docs.gitlab.com",
+      "note": "Support is available through community forums for all users and a ticketed support portal for paid tiers."
+    },
+    {
+      "tag": "support",
+      "source_url": "https://about.gitlab.com/integrations",
+      "note": "Integrations exist for issue trackers, chat tools, and external CI/CD or security scanning tools."
+    },
+    {
+      "tag": "integrations",
+      "source_url": "https://docs.gitlab.com",
+      "note": "Support is available through community forums for all users and a ticketed support portal for paid tiers."
+    },
+    {
+      "tag": "integrations",
+      "source_url": "https://about.gitlab.com/integrations",
+      "note": "Integrations exist for issue trackers, chat tools, and external CI/CD or security scanning tools."
+    },
+    {
+      "tag": "documentation",
+      "source_url": "https://docs.gitlab.com",
+      "note": "Support is available through community forums for all users and a ticketed support portal for paid tiers."
+    },
+    {
+      "tag": "uptime",
+      "source_url": "https://status.gitlab.com",
+      "note": "GitLab.com publishes a public status page tracking uptime for core services and archives past incidents with root-cause summaries."
+    }
+  ],
+  "confidence_level": "High",
+  "generated_date": "2026-07-19",
+  "disclaimer": "This is an automated first-pass research aid built from public sources only. It is not a risk score, compliance determination, or procurement decision. A human reviewer must verify all findings before any vendor decision is made."
+}

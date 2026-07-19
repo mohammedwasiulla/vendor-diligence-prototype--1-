@@ -1,0 +1,72 @@
+{
+  "vendor_name": "Postman",
+  "product_category": "API development and testing platform",
+  "sources_used": [
+    "https://learning.postman.com",
+    "https://www.postman.com",
+    "https://www.postman.com/integrations",
+    "https://www.postman.com/legal/privacy-policy",
+    "https://www.postman.com/pricing",
+    "https://www.postman.com/security"
+  ],
+  "security_and_trust": "- SSO is available on higher-tier plans for centralized authentication. (source: https://www.postman.com/security)",
+  "privacy_and_data_handling": "- Postman's privacy policy describes data collected through use of the platform, retention practices, and rights available to users under applicable privacy laws such as GDPR. (source: https://www.postman.com/legal/privacy-policy)",
+  "support_and_documentation": "No support or documentation availability information found.",
+  "integrations_and_api": "- Postman is a platform for designing, testing, and documenting APIs, used by individual developers and teams to build collections of API requests, run automated test suites, and mock API responses during development. (source: https://www.postman.com) - Postman is a platform for designing, testing, and documenting APIs, used by individual developers and teams to build collections of API requests, run automated test suites, and mock API responses during development. (source: https://learning.postman.com) - Postman integrates with CI/CD systems, API gateways, and offers its own public API along with webhooks for monitor and collection run notifications. (source: https://www.postman.com/integrations)",
+  "pricing_and_plans": "- Postman offers a Free plan with usage limits, and paid Basic, Professional, and Enterprise plans billed per user per month with added collaboration, governance, and admin controls. (source: https://www.postman.com/pricing) - SSO is available on higher-tier plans for centralized authentication. (source: https://www.postman.com/security)",
+  "missing_or_unclear": [
+    "support",
+    "documentation"
+  ],
+  "review_flags": [],
+  "evidence_snippets": [
+    {
+      "tag": "integrations",
+      "source_url": "https://www.postman.com",
+      "note": "Postman is a platform for designing, testing, and documenting APIs, used by individual developers and teams to build collections of API requests, run automated test suites, and mock API responses during development."
+    },
+    {
+      "tag": "integrations",
+      "source_url": "https://learning.postman.com",
+      "note": "Postman is a platform for designing, testing, and documenting APIs, used by individual developers and teams to build collections of API requests, run automated test suites, and mock API responses during development."
+    },
+    {
+      "tag": "product",
+      "source_url": "https://www.postman.com",
+      "note": "Postman is a platform for designing, testing, and documenting APIs, used by individual developers and teams to build collections of API requests, run automated test suites, and mock API responses during development."
+    },
+    {
+      "tag": "product",
+      "source_url": "https://www.postman.com/legal/privacy-policy",
+      "note": "Postman's privacy policy describes data collected through use of the platform, retention practices, and rights available to users under applicable privacy laws such as GDPR."
+    },
+    {
+      "tag": "pricing",
+      "source_url": "https://www.postman.com/pricing",
+      "note": "Postman offers a Free plan with usage limits, and paid Basic, Professional, and Enterprise plans billed per user per month with added collaboration, governance, and admin controls."
+    },
+    {
+      "tag": "pricing",
+      "source_url": "https://www.postman.com/security",
+      "note": "SSO is available on higher-tier plans for centralized authentication."
+    },
+    {
+      "tag": "security",
+      "source_url": "https://www.postman.com/security",
+      "note": "SSO is available on higher-tier plans for centralized authentication."
+    },
+    {
+      "tag": "uptime",
+      "source_url": "https://www.postman.com/security",
+      "note": "SSO is available on higher-tier plans for centralized authentication."
+    },
+    {
+      "tag": "privacy",
+      "source_url": "https://www.postman.com/legal/privacy-policy",
+      "note": "Postman's privacy policy describes data collected through use of the platform, retention practices, and rights available to users under applicable privacy laws such as GDPR."
+    }
+  ],
+  "confidence_level": "High",
+  "generated_date": "2026-07-19",
+  "disclaimer": "This is an automated first-pass research aid built from public sources only. It is not a risk score, compliance determination, or procurement decision. A human reviewer must verify all findings before any vendor decision is made."
+}

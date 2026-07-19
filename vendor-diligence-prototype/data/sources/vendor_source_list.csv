@@ -1,0 +1,42 @@
+vendor_name,source_url,product_category
+GitHub,https://github.com,Developer / DevOps productivity platform
+GitHub,https://github.com/pricing,Developer / DevOps productivity platform
+GitHub,https://github.com/security,Developer / DevOps productivity platform
+GitHub,https://github.com/site/privacy,Developer / DevOps productivity platform
+GitHub,https://docs.github.com,Developer / DevOps productivity platform
+GitHub,https://github.com/marketplace,Developer / DevOps productivity platform
+GitHub,https://www.githubstatus.com,Developer / DevOps productivity platform
+GitLab,https://about.gitlab.com,DevOps platform (source control, CI/CD)
+GitLab,https://about.gitlab.com/pricing,DevOps platform (source control, CI/CD)
+GitLab,https://about.gitlab.com/security,DevOps platform (source control, CI/CD)
+GitLab,https://about.gitlab.com/privacy,DevOps platform (source control, CI/CD)
+GitLab,https://docs.gitlab.com,DevOps platform (source control, CI/CD)
+GitLab,https://about.gitlab.com/integrations,DevOps platform (source control, CI/CD)
+GitLab,https://status.gitlab.com,DevOps platform (source control, CI/CD)
+Postman,https://www.postman.com,API development and testing platform
+Postman,https://www.postman.com/pricing,API development and testing platform
+Postman,https://www.postman.com/security,API development and testing platform
+Postman,https://www.postman.com/legal/privacy-policy,API development and testing platform
+Postman,https://learning.postman.com,API development and testing platform
+Postman,https://www.postman.com/integrations,API development and testing platform
+Linear,https://linear.app,Software project / issue tracking tool
+Linear,https://linear.app/pricing,Software project / issue tracking tool
+Linear,https://linear.app/trust,Software project / issue tracking tool
+Linear,https://linear.app/privacy,Software project / issue tracking tool
+Linear,https://linear.app/docs,Software project / issue tracking tool
+Linear,https://linear.app/integrations,Software project / issue tracking tool
+Linear,https://linearstatus.com,Software project / issue tracking tool
+Notion,https://www.notion.so,Productivity / workspace and documentation tool
+Notion,https://www.notion.so/pricing,Productivity / workspace and documentation tool
+Notion,https://www.notion.so/security,Productivity / workspace and documentation tool
+Notion,https://www.notion.so/privacy,Productivity / workspace and documentation tool
+Notion,https://www.notion.so/help,Productivity / workspace and documentation tool
+Notion,https://www.notion.so/integrations,Productivity / workspace and documentation tool
+Notion,https://status.notion.so,Productivity / workspace and documentation tool
+Vercel,https://vercel.com,Cloud hosting / frontend deployment platform
+Vercel,https://vercel.com/pricing,Cloud hosting / frontend deployment platform
+Vercel,https://vercel.com/security,Cloud hosting / frontend deployment platform
+Vercel,https://vercel.com/legal/privacy-policy,Cloud hosting / frontend deployment platform
+Vercel,https://vercel.com/docs,Cloud hosting / frontend deployment platform
+Vercel,https://vercel.com/integrations,Cloud hosting / frontend deployment platform
+Vercel,https://www.vercel-status.com,Cloud hosting / frontend deployment platform

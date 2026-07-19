@@ -1,0 +1,107 @@
+[
+  {
+    "vendor_name": "Vercel",
+    "source_url": "https://vercel.com",
+    "source_type": "official_product_page",
+    "page_title": "Vercel - Frontend cloud platform",
+    "collected_text": "Vercel provides hosting and deployment infrastructure for frontend web applications, with built-in CI/CD from Git, edge network delivery, and serverless function support.",
+    "date_collected": "2026-07-19",
+    "tags": [
+      "support"
+    ],
+    "evidence_note": "Vercel provides hosting and deployment infrastructure for frontend web applications, with built-in CI/CD from Git, edge network delivery, and serverless function support.",
+    "extraction_method": "rule_based",
+    "char_count": 170
+  },
+  {
+    "vendor_name": "Vercel",
+    "source_url": "https://vercel.com/pricing",
+    "source_type": "pricing_page",
+    "page_title": "Vercel Pricing",
+    "collected_text": "Vercel offers a Hobby plan free for personal projects, and paid Pro and Enterprise plans billed per member per month or via custom contract, with Enterprise adding SLAs and dedicated support.",
+    "date_collected": "2026-07-19",
+    "tags": [
+      "pricing",
+      "support"
+    ],
+    "evidence_note": "Vercel offers a Hobby plan free for personal projects, and paid Pro and Enterprise plans billed per member per month or via custom contract, with Enterprise adding SLAs and dedicated support.",
+    "extraction_method": "rule_based",
+    "char_count": 191
+  },
+  {
+    "vendor_name": "Vercel",
+    "source_url": "https://vercel.com/security",
+    "source_type": "security_trust_page",
+    "page_title": "Vercel Trust Center",
+    "collected_text": "Vercel's trust center references SOC 2 Type II reporting, encryption in transit and at rest, and a responsible disclosure / bug bounty program for reporting vulnerabilities.",
+    "date_collected": "2026-07-19",
+    "tags": [
+      "security"
+    ],
+    "evidence_note": "Vercel's trust center references SOC 2 Type II reporting, encryption in transit and at rest, and a responsible disclosure / bug bounty program for reporting vulnerabilities.",
+    "extraction_method": "rule_based",
+    "char_count": 173
+  },
+  {
+    "vendor_name": "Vercel",
+    "source_url": "https://vercel.com/legal/privacy-policy",
+    "source_type": "privacy_policy",
+    "page_title": "Vercel Privacy Policy",
+    "collected_text": "Vercel's privacy policy describes personal data collected through the platform, sub-processor disclosures, and data subject rights under GDPR and CCPA.",
+    "date_collected": "2026-07-19",
+    "tags": [
+      "security",
+      "privacy",
+      "product"
+    ],
+    "evidence_note": "Vercel's privacy policy describes personal data collected through the platform, sub-processor disclosures, and data subject rights under GDPR and CCPA.",
+    "extraction_method": "rule_based",
+    "char_count": 151
+  },
+  {
+    "vendor_name": "Vercel",
+    "source_url": "https://vercel.com/docs",
+    "source_type": "help_center",
+    "page_title": "Vercel Docs",
+    "collected_text": "Vercel's documentation covers deployment guides, framework-specific configuration, and a CLI/API reference. Support is available via community Discord and a ticketed system for paid plans.",
+    "date_collected": "2026-07-19",
+    "tags": [
+      "pricing",
+      "support",
+      "integrations",
+      "documentation"
+    ],
+    "evidence_note": "Support is available via community Discord and a ticketed system for paid plans.",
+    "extraction_method": "rule_based",
+    "char_count": 188
+  },
+  {
+    "vendor_name": "Vercel",
+    "source_url": "https://vercel.com/integrations",
+    "source_type": "integration_page",
+    "page_title": "Vercel Integrations",
+    "collected_text": "Vercel offers a REST API and an integrations marketplace connecting CMS, analytics, and monitoring tools to deployed projects.",
+    "date_collected": "2026-07-19",
+    "tags": [
+      "integrations"
+    ],
+    "evidence_note": "Vercel offers a REST API and an integrations marketplace connecting CMS, analytics, and monitoring tools to deployed projects.",
+    "extraction_method": "rule_based",
+    "char_count": 126
+  },
+  {
+    "vendor_name": "Vercel",
+    "source_url": "https://www.vercel-status.com",
+    "source_type": "status_page",
+    "page_title": "Vercel Status",
+    "collected_text": "Vercel publishes a real-time status page for its build system, edge network, and API, along with historical incident reports.",
+    "date_collected": "2026-07-19",
+    "tags": [
+      "integrations",
+      "uptime"
+    ],
+    "evidence_note": "Vercel publishes a real-time status page for its build system, edge network, and API, along with historical incident reports.",
+    "extraction_method": "rule_based",
+    "char_count": 125
+  }
+]

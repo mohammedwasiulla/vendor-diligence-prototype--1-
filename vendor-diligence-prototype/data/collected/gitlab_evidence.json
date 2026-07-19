@@ -1,0 +1,107 @@
+[
+  {
+    "vendor_name": "GitLab",
+    "source_url": "https://about.gitlab.com",
+    "source_type": "official_product_page",
+    "page_title": "GitLab - The DevOps Platform",
+    "collected_text": "GitLab is a single application covering the software development lifecycle: source control, CI/CD pipelines, container registry, and security scanning. Available as a SaaS offering or self-managed on customer infrastructure.",
+    "date_collected": "2026-07-19",
+    "tags": [
+      "security"
+    ],
+    "evidence_note": "GitLab is a single application covering the software development lifecycle: source control, CI/CD pipelines, container registry, and security scanning.",
+    "extraction_method": "rule_based",
+    "char_count": 224
+  },
+  {
+    "vendor_name": "GitLab",
+    "source_url": "https://about.gitlab.com/pricing",
+    "source_type": "pricing_page",
+    "page_title": "GitLab Pricing",
+    "collected_text": "GitLab offers Free, Premium, and Ultimate tiers, priced per user per month, with differences in CI/CD minutes, advanced security scanning, and compliance features. Self-managed licensing is also available.",
+    "date_collected": "2026-07-19",
+    "tags": [
+      "security",
+      "pricing",
+      "product"
+    ],
+    "evidence_note": "GitLab offers Free, Premium, and Ultimate tiers, priced per user per month, with differences in CI/CD minutes, advanced security scanning, and compliance features.",
+    "extraction_method": "rule_based",
+    "char_count": 205
+  },
+  {
+    "vendor_name": "GitLab",
+    "source_url": "https://about.gitlab.com/security",
+    "source_type": "security_trust_page",
+    "page_title": "GitLab Trust Center",
+    "collected_text": "GitLab publishes information on its security program including SOC 2 Type II attestation, ISO 27001 certification, and a coordinated vulnerability disclosure / bug bounty program. Access control features include SSO and SAML for group-level authentication.",
+    "date_collected": "2026-07-19",
+    "tags": [
+      "security",
+      "product"
+    ],
+    "evidence_note": "Access control features include SSO and SAML for group-level authentication.",
+    "extraction_method": "rule_based",
+    "char_count": 256
+  },
+  {
+    "vendor_name": "GitLab",
+    "source_url": "https://about.gitlab.com/privacy",
+    "source_type": "privacy_policy",
+    "page_title": "GitLab Privacy Statement",
+    "collected_text": "GitLab's privacy statement outlines categories of personal data processed, legal bases under GDPR, and data subject rights including access and erasure requests. A data processing addendum is available for enterprise customers.",
+    "date_collected": "2026-07-19",
+    "tags": [
+      "privacy"
+    ],
+    "evidence_note": "A data processing addendum is available for enterprise customers.",
+    "extraction_method": "rule_based",
+    "char_count": 227
+  },
+  {
+    "vendor_name": "GitLab",
+    "source_url": "https://docs.gitlab.com",
+    "source_type": "help_center",
+    "page_title": "GitLab Docs",
+    "collected_text": "GitLab documentation includes user guides, an API reference, and administrator handbooks. Support is available through community forums for all users and a ticketed support portal for paid tiers.",
+    "date_collected": "2026-07-19",
+    "tags": [
+      "support",
+      "integrations",
+      "documentation"
+    ],
+    "evidence_note": "Support is available through community forums for all users and a ticketed support portal for paid tiers.",
+    "extraction_method": "rule_based",
+    "char_count": 195
+  },
+  {
+    "vendor_name": "GitLab",
+    "source_url": "https://about.gitlab.com/integrations",
+    "source_type": "integration_page",
+    "page_title": "GitLab Integrations",
+    "collected_text": "GitLab exposes a REST and GraphQL API and supports webhooks. Integrations exist for issue trackers, chat tools, and external CI/CD or security scanning tools.",
+    "date_collected": "2026-07-19",
+    "tags": [
+      "security",
+      "support",
+      "integrations"
+    ],
+    "evidence_note": "Integrations exist for issue trackers, chat tools, and external CI/CD or security scanning tools.",
+    "extraction_method": "rule_based",
+    "char_count": 158
+  },
+  {
+    "vendor_name": "GitLab",
+    "source_url": "https://status.gitlab.com",
+    "source_type": "status_page",
+    "page_title": "GitLab Status",
+    "collected_text": "GitLab.com publishes a public status page tracking uptime for core services and archives past incidents with root-cause summaries.",
+    "date_collected": "2026-07-19",
+    "tags": [
+      "uptime"
+    ],
+    "evidence_note": "GitLab.com publishes a public status page tracking uptime for core services and archives past incidents with root-cause summaries.",
+    "extraction_method": "rule_based",
+    "char_count": 130
+  }
+]

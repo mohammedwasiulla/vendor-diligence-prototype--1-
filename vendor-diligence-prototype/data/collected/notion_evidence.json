@@ -1,0 +1,105 @@
+[
+  {
+    "vendor_name": "Notion",
+    "source_url": "https://www.notion.so",
+    "source_type": "official_product_page",
+    "page_title": "Notion - All-in-one workspace",
+    "collected_text": "Notion is a workspace application combining notes, documents, wikis, and lightweight project tracking in a single, flexible interface built around nested pages and databases.",
+    "date_collected": "2026-07-19",
+    "tags": [],
+    "evidence_note": "Notion is a workspace application combining notes, documents, wikis, and lightweight project tracking in a single, flexible interface built around nested pages and databases.",
+    "extraction_method": "rule_based",
+    "char_count": 174
+  },
+  {
+    "vendor_name": "Notion",
+    "source_url": "https://www.notion.so/pricing",
+    "source_type": "pricing_page",
+    "page_title": "Notion Pricing",
+    "collected_text": "Notion offers a Free plan for individuals, and paid Plus, Business, and Enterprise plans billed per member per month, with higher tiers adding advanced permissions and admin tools.",
+    "date_collected": "2026-07-19",
+    "tags": [
+      "pricing"
+    ],
+    "evidence_note": "Notion offers a Free plan for individuals, and paid Plus, Business, and Enterprise plans billed per member per month, with higher tiers adding advanced permissions and admin tools.",
+    "extraction_method": "rule_based",
+    "char_count": 180
+  },
+  {
+    "vendor_name": "Notion",
+    "source_url": "https://www.notion.so/security",
+    "source_type": "security_trust_page",
+    "page_title": "Notion Security",
+    "collected_text": "Notion's security page describes encryption of data at rest and in transit, SOC 2 Type II reporting availability for business customers, and support for SSO/SAML on higher-tier plans.",
+    "date_collected": "2026-07-19",
+    "tags": [
+      "security",
+      "pricing",
+      "support",
+      "uptime"
+    ],
+    "evidence_note": "Notion's security page describes encryption of data at rest and in transit, SOC 2 Type II reporting availability for business customers, and support for SSO/SAML on higher-tier plans.",
+    "extraction_method": "rule_based",
+    "char_count": 183
+  },
+  {
+    "vendor_name": "Notion",
+    "source_url": "https://www.notion.so/privacy",
+    "source_type": "privacy_policy",
+    "page_title": "Notion Privacy Policy",
+    "collected_text": "Notion's privacy policy describes categories of personal data collected, use of that data, and user rights, including data export and deletion requests, under applicable privacy regulations.",
+    "date_collected": "2026-07-19",
+    "tags": [
+      "privacy"
+    ],
+    "evidence_note": "Notion's privacy policy describes categories of personal data collected, use of that data, and user rights, including data export and deletion requests, under applicable privacy regulations.",
+    "extraction_method": "rule_based",
+    "char_count": 190
+  },
+  {
+    "vendor_name": "Notion",
+    "source_url": "https://www.notion.so/help",
+    "source_type": "help_center",
+    "page_title": "Notion Help Center",
+    "collected_text": "The Notion Help Center offers setup guides, template galleries, and an API reference. Community forums supplement official support; paid plans include access to priority support channels.",
+    "date_collected": "2026-07-19",
+    "tags": [
+      "pricing",
+      "support",
+      "integrations",
+      "documentation"
+    ],
+    "evidence_note": "Community forums supplement official support; paid plans include access to priority support channels.",
+    "extraction_method": "rule_based",
+    "char_count": 187
+  },
+  {
+    "vendor_name": "Notion",
+    "source_url": "https://www.notion.so/integrations",
+    "source_type": "integration_page",
+    "page_title": "Notion Integrations",
+    "collected_text": "Notion offers a public API and a directory of third-party integrations for calendar, chat, and automation tools, along with webhooooks-style automations for connected apps.",
+    "date_collected": "2026-07-19",
+    "tags": [
+      "integrations"
+    ],
+    "evidence_note": "Notion offers a public API and a directory of third-party integrations for calendar, chat, and automation tools, along with webhooooks-style automations for connected apps.",
+    "extraction_method": "rule_based",
+    "char_count": 172
+  },
+  {
+    "vendor_name": "Notion",
+    "source_url": "https://status.notion.so",
+    "source_type": "status_page",
+    "page_title": "Notion Status",
+    "collected_text": "Notion maintains a public status page tracking uptime for its web, desktop, and API services with an incident history log.",
+    "date_collected": "2026-07-19",
+    "tags": [
+      "integrations",
+      "uptime"
+    ],
+    "evidence_note": "Notion maintains a public status page tracking uptime for its web, desktop, and API services with an incident history log.",
+    "extraction_method": "rule_based",
+    "char_count": 122
+  }
+]

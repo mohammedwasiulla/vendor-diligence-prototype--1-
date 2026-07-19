@@ -1,0 +1,95 @@
+{
+  "vendor_name": "GitHub",
+  "product_category": "Developer / DevOps productivity platform",
+  "sources_used": [
+    "https://docs.github.com",
+    "https://github.com",
+    "https://github.com/marketplace",
+    "https://github.com/pricing",
+    "https://github.com/security",
+    "https://github.com/site/privacy",
+    "https://www.githubstatus.com"
+  ],
+  "security_and_trust": "- GitHub offers a Free plan for individuals and open source projects, a Team plan billed per user per month, and an Enterprise plan with additional admin, security, and compliance controls billed annually per user. (source: https://github.com/pricing) - Two-factor authentication (2FA) and SSO via SAML are supported for account access control. (source: https://github.com/security)",
+  "privacy_and_data_handling": "- Data retention periods vary by data category. (source: https://github.com/site/privacy)",
+  "support_and_documentation": "- Two-factor authentication (2FA) and SSO via SAML are supported for account access control. (source: https://github.com/security) - Support channels include community discussions and a support ticket system for paid plans; response time targets differ by plan tier. (source: https://docs.github.com)",
+  "integrations_and_api": "- Support channels include community discussions and a support ticket system for paid plans; response time targets differ by plan tier. (source: https://docs.github.com) - The GitHub status page reports real-time operational status across services (Git operations, Actions, Pages, API requests) and publishes incident history with post-incident summaries. (source: https://www.githubstatus.com)",
+  "pricing_and_plans": "- GitHub offers a Free plan for individuals and open source projects, a Team plan billed per user per month, and an Enterprise plan with additional admin, security, and compliance controls billed annually per user. (source: https://github.com/pricing) - Support channels include community discussions and a support ticket system for paid plans; response time targets differ by plan tier. (source: https://docs.github.com)",
+  "missing_or_unclear": [],
+  "review_flags": [],
+  "evidence_snippets": [
+    {
+      "tag": "product",
+      "source_url": "https://github.com",
+      "note": "Core features include repositories, issues, pull requests, GitHub Actions for CI/CD, and Copilot for AI-assisted coding."
+    },
+    {
+      "tag": "product",
+      "source_url": "https://github.com/marketplace",
+      "note": "Core features include repositories, issues, pull requests, GitHub Actions for CI/CD, and Copilot for AI-assisted coding."
+    },
+    {
+      "tag": "security",
+      "source_url": "https://github.com/pricing",
+      "note": "GitHub offers a Free plan for individuals and open source projects, a Team plan billed per user per month, and an Enterprise plan with additional admin, security, and compliance controls billed annually per user."
+    },
+    {
+      "tag": "security",
+      "source_url": "https://github.com/security",
+      "note": "Two-factor authentication (2FA) and SSO via SAML are supported for account access control."
+    },
+    {
+      "tag": "pricing",
+      "source_url": "https://github.com/pricing",
+      "note": "GitHub offers a Free plan for individuals and open source projects, a Team plan billed per user per month, and an Enterprise plan with additional admin, security, and compliance controls billed annually per user."
+    },
+    {
+      "tag": "pricing",
+      "source_url": "https://docs.github.com",
+      "note": "Support channels include community discussions and a support ticket system for paid plans; response time targets differ by plan tier."
+    },
+    {
+      "tag": "support",
+      "source_url": "https://github.com/security",
+      "note": "Two-factor authentication (2FA) and SSO via SAML are supported for account access control."
+    },
+    {
+      "tag": "support",
+      "source_url": "https://docs.github.com",
+      "note": "Support channels include community discussions and a support ticket system for paid plans; response time targets differ by plan tier."
+    },
+    {
+      "tag": "documentation",
+      "source_url": "https://github.com/security",
+      "note": "Two-factor authentication (2FA) and SSO via SAML are supported for account access control."
+    },
+    {
+      "tag": "documentation",
+      "source_url": "https://docs.github.com",
+      "note": "Support channels include community discussions and a support ticket system for paid plans; response time targets differ by plan tier."
+    },
+    {
+      "tag": "privacy",
+      "source_url": "https://github.com/site/privacy",
+      "note": "Data retention periods vary by data category."
+    },
+    {
+      "tag": "integrations",
+      "source_url": "https://docs.github.com",
+      "note": "Support channels include community discussions and a support ticket system for paid plans; response time targets differ by plan tier."
+    },
+    {
+      "tag": "integrations",
+      "source_url": "https://www.githubstatus.com",
+      "note": "The GitHub status page reports real-time operational status across services (Git operations, Actions, Pages, API requests) and publishes incident history with post-incident summaries."
+    },
+    {
+      "tag": "uptime",
+      "source_url": "https://www.githubstatus.com",
+      "note": "The GitHub status page reports real-time operational status across services (Git operations, Actions, Pages, API requests) and publishes incident history with post-incident summaries."
+    }
+  ],
+  "confidence_level": "High",
+  "generated_date": "2026-07-19",
+  "disclaimer": "This is an automated first-pass research aid built from public sources only. It is not a risk score, compliance determination, or procurement decision. A human reviewer must verify all findings before any vendor decision is made."
+}

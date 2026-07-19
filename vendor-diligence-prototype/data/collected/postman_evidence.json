@@ -1,0 +1,91 @@
+[
+  {
+    "vendor_name": "Postman",
+    "source_url": "https://www.postman.com",
+    "source_type": "official_product_page",
+    "page_title": "Postman - API Platform",
+    "collected_text": "Postman is a platform for designing, testing, and documenting APIs, used by individual developers and teams to build collections of API requests, run automated test suites, and mock API responses during development.",
+    "date_collected": "2026-07-19",
+    "tags": [
+      "integrations",
+      "product"
+    ],
+    "evidence_note": "Postman is a platform for designing, testing, and documenting APIs, used by individual developers and teams to build collections of API requests, run automated test suites, and mock API responses during development.",
+    "extraction_method": "rule_based",
+    "char_count": 215
+  },
+  {
+    "vendor_name": "Postman",
+    "source_url": "https://www.postman.com/pricing",
+    "source_type": "pricing_page",
+    "page_title": "Postman Pricing",
+    "collected_text": "Postman offers a Free plan with usage limits, and paid Basic, Professional, and Enterprise plans billed per user per month with added collaboration, governance, and admin controls.",
+    "date_collected": "2026-07-19",
+    "tags": [
+      "pricing"
+    ],
+    "evidence_note": "Postman offers a Free plan with usage limits, and paid Basic, Professional, and Enterprise plans billed per user per month with added collaboration, governance, and admin controls.",
+    "extraction_method": "rule_based",
+    "char_count": 180
+  },
+  {
+    "vendor_name": "Postman",
+    "source_url": "https://www.postman.com/security",
+    "source_type": "security_trust_page",
+    "page_title": "Postman Trust Center",
+    "collected_text": "Postman's trust center describes encryption practices, SOC 2 Type II reporting availability, and role-based access control. SSO is available on higher-tier plans for centralized authentication.",
+    "date_collected": "2026-07-19",
+    "tags": [
+      "security",
+      "pricing",
+      "uptime"
+    ],
+    "evidence_note": "SSO is available on higher-tier plans for centralized authentication.",
+    "extraction_method": "rule_based",
+    "char_count": 193
+  },
+  {
+    "vendor_name": "Postman",
+    "source_url": "https://www.postman.com/legal/privacy-policy",
+    "source_type": "privacy_policy",
+    "page_title": "Postman Privacy Policy",
+    "collected_text": "Postman's privacy policy describes data collected through use of the platform, retention practices, and rights available to users under applicable privacy laws such as GDPR.",
+    "date_collected": "2026-07-19",
+    "tags": [
+      "privacy",
+      "product"
+    ],
+    "evidence_note": "Postman's privacy policy describes data collected through use of the platform, retention practices, and rights available to users under applicable privacy laws such as GDPR.",
+    "extraction_method": "rule_based",
+    "char_count": 173
+  },
+  {
+    "vendor_name": "Postman",
+    "source_url": "https://learning.postman.com",
+    "source_type": "official_product_page",
+    "page_title": "Postman - API Platform",
+    "collected_text": "Postman is a platform for designing, testing, and documenting APIs, used by individual developers and teams to build collections of API requests, run automated test suites, and mock API responses during development.",
+    "date_collected": "2026-07-19",
+    "tags": [
+      "integrations",
+      "product"
+    ],
+    "evidence_note": "Postman is a platform for designing, testing, and documenting APIs, used by individual developers and teams to build collections of API requests, run automated test suites, and mock API responses during development.",
+    "extraction_method": "rule_based",
+    "char_count": 215
+  },
+  {
+    "vendor_name": "Postman",
+    "source_url": "https://www.postman.com/integrations",
+    "source_type": "integration_page",
+    "page_title": "Postman Integrations",
+    "collected_text": "Postman integrates with CI/CD systems, API gateways, and offers its own public API along with webhooks for monitor and collection run notifications.",
+    "date_collected": "2026-07-19",
+    "tags": [
+      "integrations"
+    ],
+    "evidence_note": "Postman integrates with CI/CD systems, API gateways, and offers its own public API along with webhooks for monitor and collection run notifications.",
+    "extraction_method": "rule_based",
+    "char_count": 148
+  }
+]
