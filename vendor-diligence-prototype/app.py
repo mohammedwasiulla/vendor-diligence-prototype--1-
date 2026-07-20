@@ -49,23 +49,25 @@ st.set_page_config(
     page_title="Vendor Due-Diligence Research Workflow",
     page_icon="🗂️",
     layout="wide",
+    initial_sidebar_state="expanded",
 )
 
 # --------------------------------------------------------------------------
-# THEME / DESIGN TOKENS
+# THEME / DESIGN TOKENS — unified dark "case file" theme
 # --------------------------------------------------------------------------
-INK = "#101B22"          # case-file cover (sidebar)
-INK_SOFT = "#182530"      # sidebar secondary surfaces
-PAPER = "#FBFAF5"         # main desk background
-PAPER_LINE = "#E4DFD2"    # hairline rules on paper
-TEXT_INK = "#1B2228"
-TEXT_MUTED = "#65707A"
-TEXT_ON_INK = "#E9E4D8"
-TEXT_ON_INK_MUTED = "#93A0A8"
-ACCENT_VERIFIED = "#3A7A5D"   # forest green - evidence found / high confidence
-ACCENT_FLAG = "#B8802E"       # amber - medium confidence / needs review
-ACCENT_LOW = "#B5504B"        # brick red - low confidence / failed fetch
-ACCENT_LINK = "#3D6E8C"       # muted teal-blue for links
+SIDEBAR_INK = "#0C151B"       # case-file cover, slightly deeper than the main desk
+MAIN_BG = "#121D25"           # main desk, dark ink family (matches sidebar, not paper)
+CARD_BG = "#182530"           # card / panel surfaces
+CARD_BG_ALT = "#1D2B37"       # expander / input surfaces
+BORDER = "#2A3944"            # hairline borders on dark
+TEXT_INK = "#ECE7D9"          # primary text - warm paper tone, kept even in dark mode
+TEXT_MUTED = "#8A96A0"
+TEXT_ON_INK = "#ECE7D9"
+TEXT_ON_INK_MUTED = "#8A96A0"
+ACCENT_VERIFIED = "#4FB088"   # brighter forest green - readable on dark
+ACCENT_FLAG = "#D9A24B"       # brighter amber
+ACCENT_LOW = "#E2827D"        # brighter brick/coral red
+ACCENT_LINK = "#7FB3D5"       # light teal-blue for links on dark
 
 CONFIDENCE_STYLE = {
     "High": {"color": ACCENT_VERIFIED, "label": "VERIFIED — HIGH CONFIDENCE"},
@@ -81,18 +83,21 @@ html, body, [class*="css"] {{
     font-family: 'Inter', sans-serif;
 }}
 
-/* ---------- App background ---------- */
+/* ---------- App background — dark ink, matches the sidebar ---------- */
 [data-testid="stAppViewContainer"] {{
-    background: {PAPER};
+    background: {MAIN_BG};
 }}
 [data-testid="stHeader"] {{
     background: transparent;
 }}
+[data-testid="stToolbar"] * {{
+    color: {TEXT_MUTED} !important;
+}}
 
 /* ---------- Sidebar = case file cover ---------- */
 [data-testid="stSidebar"] {{
-    background: linear-gradient(180deg, {INK} 0%, {INK_SOFT} 100%);
-    border-right: 1px solid #05090C;
+    background: linear-gradient(180deg, {SIDEBAR_INK} 0%, {CARD_BG} 100%);
+    border-right: 1px solid #060B0F;
 }}
 [data-testid="stSidebar"] * {{
     color: {TEXT_ON_INK} !important;
@@ -108,13 +113,13 @@ html, body, [class*="css"] {{
     letter-spacing: 0.01em;
 }}
 [data-testid="stSidebar"] hr {{
-    border-color: #2A3944 !important;
+    border-color: {BORDER} !important;
 }}
 [data-testid="stSidebar"] [data-testid="stTextArea"] textarea,
 [data-testid="stSidebar"] [data-baseweb="select"] > div {{
-    background: {INK_SOFT} !important;
+    background: {CARD_BG_ALT} !important;
     color: {TEXT_ON_INK} !important;
-    border: 1px solid #2A3944 !important;
+    border: 1px solid {BORDER} !important;
     font-family: 'IBM Plex Mono', monospace !important;
     font-size: 0.78rem !important;
 }}
@@ -137,16 +142,44 @@ html, body, [class*="css"] {{
     text-transform: uppercase;
     font-size: 0.8rem !important;
     padding: 0.65rem 1rem !important;
-    box-shadow: 0 2px 0 rgba(0,0,0,0.35);
+    color: #0C1712 !important;
+    box-shadow: 0 2px 0 rgba(0,0,0,0.45);
+}}
+[data-testid="stSidebar"] [data-testid="stBaseButton-primary"] p {{
+    color: #0C1712 !important;
 }}
 [data-testid="stSidebar"] [data-testid="stBaseButton-primary"]:hover {{
-    filter: brightness(1.1);
+    filter: brightness(1.12);
 }}
 
-/* ---------- Headings on paper ---------- */
-h1, h2, h3 {{
+/* ---------- Sidebar-open hint banner (main area) ---------- */
+.sidebar-hint {{
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    font-family: 'IBM Plex Mono', monospace;
+    font-size: 0.72rem;
+    letter-spacing: 0.03em;
+    color: {TEXT_MUTED};
+    background: {CARD_BG};
+    border: 1px solid {BORDER};
+    border-radius: 4px;
+    padding: 6px 12px;
+    margin-bottom: 1rem;
+    width: fit-content;
+}}
+.sidebar-hint b {{ color: {TEXT_INK}; }}
+
+/* ---------- Headings ---------- */
+h1, h2, h3, h4, h5 {{
     font-family: 'Space Grotesk', sans-serif !important;
     color: {TEXT_INK} !important;
+}}
+p, span, li, label, .stMarkdown, [data-testid="stCaptionContainer"] {{
+    color: {TEXT_INK};
+}}
+[data-testid="stCaptionContainer"] {{
+    color: {TEXT_MUTED} !important;
 }}
 [data-testid="stAppViewContainer"] a {{
     color: {ACCENT_LINK} !important;
@@ -155,7 +188,7 @@ h1, h2, h3 {{
 /* ---------- Tabs restyled as ledger dividers ---------- */
 [data-testid="stTabs"] [data-baseweb="tab-list"] {{
     gap: 4px;
-    border-bottom: 1px solid {PAPER_LINE};
+    border-bottom: 1px solid {BORDER};
 }}
 [data-testid="stTabs"] [data-baseweb="tab"] {{
     font-family: 'IBM Plex Mono', monospace;
@@ -165,34 +198,46 @@ h1, h2, h3 {{
     color: {TEXT_MUTED};
     padding: 10px 16px;
 }}
+[data-testid="stTabs"] [data-baseweb="tab"] p {{
+    color: inherit !important;
+}}
 [data-testid="stTabs"] [aria-selected="true"] {{
     color: {TEXT_INK} !important;
     border-bottom: 2px solid {ACCENT_VERIFIED} !important;
 }}
+[data-testid="stTabs"] [aria-selected="true"] p {{
+    color: {TEXT_INK} !important;
+}}
 
 /* ---------- Containers / cards ---------- */
 [data-testid="stVerticalBlockBorderWrapper"] {{
-    background: #FFFFFC;
-    border: 1px solid {PAPER_LINE} !important;
+    background: {CARD_BG};
+    border: 1px solid {BORDER} !important;
     border-radius: 6px !important;
 }}
 
 /* ---------- Expanders (evidence index cards) ---------- */
 [data-testid="stExpander"] {{
-    border: 1px dashed #C9C2AE !important;
+    border: 1px dashed #3C4C58 !important;
     border-radius: 4px !important;
-    background: #FFFFFC;
+    background: {CARD_BG};
     margin-bottom: 8px;
 }}
 [data-testid="stExpander"] summary {{
     font-family: 'IBM Plex Mono', monospace !important;
     font-size: 0.82rem !important;
+    color: {TEXT_INK} !important;
+}}
+[data-testid="stExpander"] [data-testid="stTextArea"] textarea {{
+    background: {CARD_BG_ALT} !important;
+    color: {TEXT_INK} !important;
+    border: 1px solid {BORDER} !important;
 }}
 
 /* ---------- Metrics ---------- */
 [data-testid="stMetric"] {{
-    background: #FFFFFC;
-    border: 1px solid {PAPER_LINE};
+    background: {CARD_BG};
+    border: 1px solid {BORDER};
     border-radius: 6px;
     padding: 10px 14px;
 }}
@@ -212,20 +257,39 @@ h1, h2, h3 {{
 [data-testid="stAlert"] {{
     border-radius: 4px;
     font-size: 0.88rem;
+    background: {CARD_BG} !important;
+    border: 1px solid {BORDER} !important;
 }}
+[data-testid="stAlert"] p {{
+    color: {TEXT_INK} !important;
+}}
+[data-testid="stAlertContentWarning"] {{ border-left: 3px solid {ACCENT_FLAG} !important; }}
+[data-testid="stAlertContentInfo"] {{ border-left: 3px solid {ACCENT_LINK} !important; }}
 
-/* ---------- Buttons (download etc.) on paper ---------- */
+/* ---------- Buttons (download etc.) ---------- */
 [data-testid="stAppViewContainer"] [data-testid="stBaseButton-secondary"] {{
-    border: 1px solid {TEXT_INK} !important;
+    border: 1px solid {ACCENT_LINK} !important;
     color: {TEXT_INK} !important;
     background: transparent !important;
     font-family: 'IBM Plex Mono', monospace !important;
     font-size: 0.78rem !important;
     border-radius: 3px !important;
 }}
+[data-testid="stAppViewContainer"] [data-testid="stBaseButton-secondary"] p {{
+    color: {TEXT_INK} !important;
+}}
 [data-testid="stAppViewContainer"] [data-testid="stBaseButton-secondary"]:hover {{
-    background: {TEXT_INK} !important;
-    color: {PAPER} !important;
+    background: {ACCENT_LINK} !important;
+}}
+[data-testid="stAppViewContainer"] [data-testid="stBaseButton-secondary"]:hover p {{
+    color: {SIDEBAR_INK} !important;
+}}
+
+/* ---------- Dataframe wrapper ---------- */
+[data-testid="stDataFrame"] {{
+    border: 1px solid {BORDER} !important;
+    border-radius: 4px;
+    overflow: hidden;
 }}
 
 /* ---------- Custom components ---------- */
@@ -255,15 +319,15 @@ h1, h2, h3 {{
     display: flex;
     gap: 0;
     margin: 0.4rem 0 1.6rem 0;
-    border: 1px solid {PAPER_LINE};
+    border: 1px solid {BORDER};
     border-radius: 6px;
     overflow: hidden;
-    background: #FFFFFC;
+    background: {CARD_BG};
 }}
 .stepper-step {{
     flex: 1;
     padding: 10px 16px;
-    border-right: 1px solid {PAPER_LINE};
+    border-right: 1px solid {BORDER};
     display: flex;
     align-items: center;
     gap: 10px;
@@ -278,8 +342,8 @@ h1, h2, h3 {{
     display: flex; align-items: center; justify-content: center;
     flex-shrink: 0;
 }}
-.stepper-step.done .stepper-num {{ background: {ACCENT_VERIFIED}; color: white; }}
-.stepper-step.pending .stepper-num {{ background: {PAPER_LINE}; color: {TEXT_MUTED}; }}
+.stepper-step.done .stepper-num {{ background: {ACCENT_VERIFIED}; color: #0C1712; }}
+.stepper-step.pending .stepper-num {{ background: {CARD_BG_ALT}; color: {TEXT_MUTED}; }}
 .stepper-label {{
     font-family: 'IBM Plex Mono', monospace;
     font-size: 0.72rem;
@@ -298,14 +362,14 @@ h1, h2, h3 {{
     padding: 2px 8px;
     border-radius: 3px;
     margin: 2px 4px 2px 0;
-    background: rgba(58,122,93,0.10);
+    background: rgba(79,176,136,0.14);
     color: {ACCENT_VERIFIED};
-    border: 1px solid rgba(58,122,93,0.35);
+    border: 1px solid rgba(79,176,136,0.40);
 }}
 .tag-chip.empty {{
-    background: rgba(181,80,75,0.08);
+    background: rgba(226,130,125,0.12);
     color: {ACCENT_LOW};
-    border-color: rgba(181,80,75,0.3);
+    border-color: rgba(226,130,125,0.38);
 }}
 
 .source-url {{
@@ -329,7 +393,7 @@ h1, h2, h3 {{
     letter-spacing: 0.06em;
     text-transform: uppercase;
     text-align: center;
-    background: color-mix(in srgb, var(--stamp-color) 6%, transparent);
+    background: color-mix(in srgb, var(--stamp-color) 12%, transparent);
 }}
 .stamp .stamp-level {{ font-size: 1.4rem; line-height: 1.1; }}
 .stamp .stamp-caption {{
@@ -344,7 +408,7 @@ h1, h2, h3 {{
     font-size: 0.82rem;
     color: {ACCENT_LOW};
     padding: 4px 0;
-    border-bottom: 1px dotted {PAPER_LINE};
+    border-bottom: 1px dotted {BORDER};
 }}
 .trace-line {{
     font-family: 'IBM Plex Mono', monospace;
@@ -353,7 +417,7 @@ h1, h2, h3 {{
     color: {TEXT_INK};
 }}
 .trace-time {{ color: {TEXT_MUTED}; margin-right: 8px; }}
-.trace-agent {{ font-weight: 600; }}
+.trace-agent {{ font-weight: 600; color: {ACCENT_LINK}; }}
 
 .section-label {{
     font-family: 'IBM Plex Mono', monospace;
@@ -361,7 +425,7 @@ h1, h2, h3 {{
     text-transform: uppercase;
     letter-spacing: 0.08em;
     color: {TEXT_MUTED};
-    border-bottom: 1px solid {PAPER_LINE};
+    border-bottom: 1px solid {BORDER};
     padding-bottom: 4px;
     margin: 1.1rem 0 0.5rem 0;
 }}
@@ -396,6 +460,9 @@ def render_header():
         <div class="dossier-title">Vendor Due-Diligence Dossier</div>
         <div class="dossier-subtitle">Source Collection &rarr; Evidence Extraction &rarr; Brief Review &middot;
         every finding below is source-linked and pending manual sign-off.</div>
+        <div class="sidebar-hint">&raquo;&nbsp; <b>Don't see the control panel?</b>&nbsp;
+        Click the <b>&raquo;</b> arrow at the top-left corner to open the sidebar —
+        that's where you select a vendor and run the workflow.</div>
         """,
         unsafe_allow_html=True,
     )
